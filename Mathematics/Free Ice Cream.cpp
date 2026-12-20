@@ -16,7 +16,7 @@ if(s == "+"){
     cout << "here";
     stored+=x;
 }else{
-    if (stored > x){
+    if (stored > x){ddddd
 stored-=x;
     }else{
         count++;
